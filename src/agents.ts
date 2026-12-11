@@ -561,11 +561,14 @@ export const PRICING_HTML = `<!doctype html>
 <link rel="alternate" type="text/markdown" href="/index.md">
 <script type="application/ld+json">${JSON.stringify({
   "@context": "https://schema.org",
-  "@type": "Product",
+  "@type": "SoftwareApplication",
+  "@id": `${BASE}/#app`,
   name: "receivemail.dev",
+  applicationCategory: "DeveloperApplication",
+  operatingSystem: "Any (HTTP API)",
   description: "Disposable email addresses via API for testing signup and verification-email flows.",
   url: `${BASE}/pricing`,
-  brand: { "@id": `${BASE}/#organization`, "@type": "Organization", name: "receivemail.dev" },
+  publisher: { "@id": `${BASE}/#organization` },
   offers: OFFERS.map(offerLd),
 })}</script>
 <style>
